@@ -2,7 +2,7 @@
 
 Can a high correlation justify joining two government revenue series? This audit preserves the reporting perimeter of each regional series and checks how much its level differs from the IMF observation for the same year.
 
-![Fiscal series screened by correlation and discrepancy](fiscal_finding.svg)
+![Fiscal series screened by correlation and discrepancy](finding.svg)
 
 ## Empirical run · 2000–2024
 
