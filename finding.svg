@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 260"><rect width="840" height="260" rx="14" fill="#112a36"/><g fill="#fff" font-family="sans-serif">
+<text x="34" y="47" font-size="25" font-weight="bold">Fiscal series by review status</text><text x="34" y="81" fill="#c0d0d6" font-size="17">78 comparisons • 2000–2024</text>
+<rect x="34" y="107" width="116.46153846153847" height="32" fill="#59d6b6"/><text x="34" y="189" font-size="29" font-weight="bold" fill="#59d6b6">12  ·  15.4%</text><text x="34" y="222" font-size="16">Flagged for review</text>
+<rect x="152.46153846153845" y="107" width="610.0512820512821" height="32" fill="#8fb5eb"/><text x="290" y="189" font-size="29" font-weight="bold" fill="#8fb5eb">62  ·  79.5%</text><text x="290" y="222" font-size="16">Other eligible series</text>
+<rect x="764.5128205128206" y="107" width="37.48717948717949" height="32" fill="#ffce87"/><text x="546" y="189" font-size="29" font-weight="bold" fill="#ffce87">4  ·  5.1%</text><text x="546" y="222" font-size="16">Under five paired years</text></g></svg>
