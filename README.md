@@ -19,8 +19,8 @@ Calculate Pearson correlation with at least five paired years and variation in b
 Keep the files together at the repository root. Tested with Python 3.12. From a clean environment run
 
 ```bash
-python -m pip install -r requirements-fiscal.txt
-python fiscal_analysis.py
+python -m pip install -r requirements.txt
+python analysis.py
 ```
 
 The first run requests [indicator 1246 in Spanish](https://api-cepalstat.cepal.org/cepalstat/api/v1/indicator/1246/data?lang=es) from the [CEPALSTAT public API](https://statistics.cepal.org/portal/cepalstat/open-data.html?lang=es). It decodes the dimensions returned with the data. The local copy in `results/cepal_1246.json` permits offline reruns. To refresh, move that file outside the project and rerun. Keep the entire results directory private, including when uploading manually.
